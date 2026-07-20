@@ -1,0 +1,727 @@
+{
+  "HomePage": {
+    "title": "Welcome to MojoSim",
+    "metaTitle": "MojoSim | International eSIM plans",
+    "metaDescription": "Stay connected worldwide with MojoSim eSIM data plans. Fast activation, reliable coverage, and 24/7 support.",
+    "description": "Get started by editing <path>src/app/page.tsx</path>",
+    "saveAndSee": "Save and see your changes instantly.",
+    "deployNow": "Deploy now",
+    "readDocs": "Read our docs",
+    "learn": "Learn",
+    "examples": "Examples",
+    "goToNextjs": "Go to nextjs.org →"
+  },
+  "Hero": {
+    "badge": "International eSIM card",
+    "title1": "Stay ",
+    "title2": "Connected",
+    "title3": " wherever your journey takes you.",
+    "description": "With MojoSim's eSIM, enjoy seamless internet access on every trip and avoid costly roaming charges when you get back home.",
+    "idealPlan": "Find your ideal plan",
+    "travelPlaceholder": "Where are you travelling?",
+    "daysPlaceholder": "For how many days?",
+    "searchButton": "Search Plan",
+    "trustpilotPrefix": "Based on 78,349+",
+    "trustpilotSuffix": "customer reviews on"
+  },
+  "Trustpilot": {
+    "basedOnPrefix": "Based on",
+    "reviewCount": "{count} reviews",
+    "basedOnSuffix": "on"
+  },
+  "Navbar": {
+    "home": "Home",
+    "destinations": "Destinations",
+    "about": "About Us",
+    "contact": "Contact"
+  },
+  "EsimInfo": {
+    "leftCard": {
+      "brand": "MojoSim",
+      "brandSuffix": "Plans",
+      "title": "Abroad for 30+ days?",
+      "subtitle": "Subscribe and save money overseas!",
+      "description": "Our <highlight>monthly and yearly </highlight>plans get you connected anywhere in the world as long as you want. Get started for just <highlight>$49.90/month — </highlight>plan big, <highlight> spend less, </highlight>and travel with peace of mind.",
+      "button": "Check Plans",
+      "destinations": "160 destinations",
+      "cancel": "Cancel anytime"
+    },
+    "rightCard": {
+      "title": "What is an eSIM?",
+      "description": "An eSIM is a virtual or digital SIM card that allows you to connect to mobile networks without a physical SIM card. You can store multiple eSIMs, accessing different carriers, numbers, and data plans—ideal for travel or everyday use. Activate it on your phone to get online in minutes.",
+      "button": "More Details",
+      "easyUse": "Easy to use",
+      "easyEnjoy": "Easy to enjoy",
+      "easyInstall": "Easy to install"
+    }
+  },
+  "Steps": {
+    "title": "Enjoy unlimited data in 3 steps",
+    "step1": "<highlight>Find your destination</highlight> and <highlight>select the days</highlight> for the data plan you need! <link>Check compatibility here</link>",
+    "step1Link": "Check compatibility here",
+    "step2": "Install your eSIM <highlight>using the setup guide in your email.</highlight>",
+    "step3": "<highlight> Turn on your eSIM at arrival</highlight> and connect instantly."
+  },
+  "PlansSteps": {
+    "title": "Enjoy unlimited data in 3 steps",
+    "step1": "<highlight>Customize your plan</highlight> by selecting the <highlight>unlimited internet</highlight> days you need. <link>Check compatibility list</link>",
+    "step1Link": "Check compatibility list",
+    "step2": "<highlight>Install your eSIM</highlight> with the <highlight>method you like</highlight>. Use the <highlight>app or email</highlight> guide.",
+    "step3": "<highlight> Turn on your eSIM at arrival</highlight> and connect instantly."
+  },
+  "Mojofeature": {
+    "title": "Enjoy reliable and affordable internet in your trips. We got you covered.",
+    "button": "I want my eSIM",
+    "feature1": {
+      "title": "Keep using your favorite Apps",
+      "description": "Get that safe ride home, find that good restaurant and pin the local attractions, <highlight>all while staying connected with your loved ones.</highlight>"
+    },
+    "feature2": {
+      "title": "Get MojoCoins after buying",
+      "description": "<highlight>Earn MojoCoins </highlight> when you buy an eSIM or refer a friend and use them on future purchases!"
+    },
+    "feature3": {
+      "title": "Keep your WhatsApp number",
+      "description": "You can call and message all your contacts on WhatsApp, <highlight>like you’re in the same country.</highlight> Don’t lose touch with family and friends."
+    },
+    "feature4": {
+      "title": "24/7 Customer support",
+      "description": "In need of assistance? <highlight>Our 24/7 chat support</highlight> is just a message away to keep you connected and <highlight>help you </highlight> with everything you need."
+    },
+    "feature5": {
+      "title": "Money-back guarantee",
+      "description": "Purchase your Holiday eSIM with <highlight>peace of mind.</highlight> If your plans change, <highlight>you'll have up to 6 months </highlight> to request a refund."
+    },
+    "feature6": {
+      "title": "Fast and reliable internet connection",
+      "description": "Connect to the <highlight>best networksat your destination </highlight>  and get internet that is consistent and high speed."
+    }
+  },
+  "Sustainability": {
+    "title": "Travel the world responsibly with MojoSim, and let's say goodbye to plastic!",
+    "description": "By using eSIMs, we can eliminate the environmental impact associated with physical SIM cards production, packaging, and distribution.",
+    "learnMore": "Learn more",
+    "feature1": "Zero plastic",
+    "feature2": "Zero waste",
+    "feature3": "Zero transport",
+    "button": "Buy an eSIM"
+  },
+  "FAQ": {
+    "title": "Frequently Asked Questions (FAQs)",
+    "subtitle": "Find helpful information to answer your questions",
+    "q1": "What is an eSIM?",
+    "a1": "An eSIM is a digital SIM that allows you to activate a cellular plan from your carrier without having to use a physical SIM card.",
+    "q2": "Can I top up my eSIM?",
+    "a2": "Yes, you can top up your data plan directly through our website or app if your plan supports top-ups.",
+    "q3": "What do I do if I delete or lose my eSIM's QR code?",
+    "a3": "Don't worry! You can find your QR code in your confirmation email or by logging into your account on our website.",
+    "q4": "Do I have to activate data roaming on my device?",
+    "a4": "Yes, for the eSIM to work, you must enable Data Roaming in your device settings once you arrive at your destination.",
+    "q5": "What is the speed that I will have with the MojoSim eSIM?",
+    "a5": "You will enjoy 4G/LTE or even 5G speeds depending on the local network availability in your destination country.",
+    "q6": "Can I keep my WhatsApp number?",
+    "a6": "Absolutely! Your WhatsApp number is tied to your phone number, not your SIM card. You can keep using it without any changes.",
+    "q7": "Is MojoSim the best eSIM provider?",
+    "a7": "We offer some of the most competitive rates and reliable network coverage globally, backed by 24/7 customer support.",
+    "q8": "How can I get a refund?",
+    "a8": "If your eSIM hasn't been activated or if there's a technical issue on our end, you can request a refund within 30 days.",
+    "q9": "Can I use my SIM card and MojoSim eSIM at the same time?",
+    "a9": "Yes! Most modern smartphones allow you to use Dual SIM functionality, so you can keep your local SIM for calls and MojoSim for data.",
+    "q10": "How can I delete the MojoSim eSIM once I've used my data?",
+    "a10": "Go to your phone’s Cellular/Mobile Data settings, find the eSIM profile, and select 'Remove Cellular Plan' or 'Delete eSIM'.",
+    "q11": "How many times can I use my eSIM card?",
+    "a11": "Most of our eSIMs are designed for a single trip/period. However, some can be topped up for continued use.",
+    "q12": "How can I check how much data I have left?",
+    "a12": "You can check your data balance through your device's data usage settings or by logging into your MojoSim account."
+  },
+  "FAQPage": {
+    "metaTitle": "FAQs | MojoSim",
+    "metaDescription": "Find answers to common questions about MojoSim eSIM setup, activation, compatibility, plans, and support."
+  },
+  "AppDownload": {
+    "title": "Download the App and manage your eSIMs easily.",
+    "appStore": "App Store",
+    "googlePlay": "Google Play"
+  },
+  "LegalTerms": {
+    "title": "Terms and Conditions",
+    "metaTitle": "Terms and Conditions | MojoSim",
+    "metaDescription": "Terms and Conditions for MojoSim eSIM services, Travel Club loyalty program, and related policies."
+  },
+  "Footer": {
+    "rights": "Copyright © 2026 MojoSim. All rights reserved.",
+    "disclaimer": "Prices and plans are subject to change. See Terms of Service for full details.",
+    "termsOfService": "Terms of Service",
+    "sections": {
+      "about": {
+        "title": "About MojoSim",
+        "links": {
+          "aboutUs": "About Us",
+          "plans": "Plans",
+          "reviews": "Reviews",
+          "contactUs": "Contact us",
+          "insideMojoSim": "Inside MojoSim"
+        }
+      },
+      "destinations": {
+        "title": "Top destinations",
+        "links": {
+          "usa": "eSIM USA",
+          "europe": "eSIM Europe",
+          "japan": "eSIM Japan",
+          "canada": "eSIM Canada",
+          "india": "eSIM India",
+          "china": "eSIM China",
+          "all": "All destinations"
+        }
+      },
+      "legal": {
+        "title": "Legal",
+        "links": {
+          "terms": "Terms and conditions",
+          "privacy": "Privacy policy",
+          "refund": "Refund policy",
+          "cookies": "Cookies Policy",
+          "settings": "Cookies setting",
+          "termsOfUse": "Website Terms of Use"
+        }
+      },
+      "business": {
+        "title": "For Business",
+        "links": {
+          "plans": "Business Plans",
+          "partners": "Partners"
+        }
+      },
+      "interest": {
+        "title": "Interest",
+        "links": {
+          "blog": "Blog",
+          "devices": "eSIM compatible devices",
+          "install": "How to install and activate your eSIM",
+          "whatIs": "What is an eSIM",
+          "faqs": "FAQs",
+          "calculator": "Data calculator"
+        }
+      }
+    }
+  },
+  "AboutPage": {
+    "title": "Hey! We are MojoSim",
+    "metaTitle": "About Us | MojoSim",
+    "metaDescription": "Meet the MojoSim team and learn how we’re connecting travelers worldwide with reliable eSIM service.",
+    "description": "Discover <brand>MojoSim</brand>, the team and all the open positions",
+    "joinUs": "Join us",
+    "carouselLabel": "Team spotlight",
+    "timelineTitle": "Connecting the world one trip at a time",
+    "timelineDescription": "During a trip to Thailand, Pedro and Lidia, the founders of MojoSim, faced the frustration of having no internet connection abroad. Inspired by their struggle, they came up with a simple yet brilliant idea: letting travelers buy data plans for any destination!",
+    "timelineMarqueeLabel": "Company timeline"
+  },
+  "PlansPage": {
+    "subtitle": "Discover our Monthly eSIM Data Plans",
+    "title1": "A ",
+    "title2": "global data plan",
+    "title3": " for frequent travelers.",
+    "description1": "Monthly global data plans that keep you connected anywhere, anytime.",
+    "description2": "Starting from €45.95/month, cancel anytime.",
+    "cta": "Get connected now",
+    "features": {
+      "global": {
+        "title": "Global coverage",
+        "description": "Always connected in over 160 destinations."
+      },
+      "flexibility": {
+        "title": "Total flexibility, no commitments",
+        "description": "Cancel or reactivate anytime."
+      },
+      "devices": {
+        "title": "Internet on all your devices, hassle-free",
+        "description": "Share your data."
+      }
+    }
+  },
+  "PlansHero": {
+    "kicker": "Discover our Monthly eSIM Data Plans",
+    "metaTitle": "Plans | MojoSim",
+    "metaDescription": "Explore MojoSim eSIM plans with global coverage, flexible subscriptions, and fast activation—built for frequent travelers.",
+    "title": "A <highlight>global data plan </highlight> for frequent travelers.",
+    "subtitle": "Monthly global data plans that keep you connected anywhere, anytime.",
+    "subtitleLead": "Monthly global data plans that keep you connected anywhere, anytime.",
+    "subtitlePricing": "Starting from {price}/month, cancel anytime.",
+    "cta": "Get connected now",
+    "benefits": {
+      "globalCoverage": {
+        "title": "Global coverage",
+        "description": "Always connected in over 160 destinations.",
+        "imageAlt": "Global coverage illustration"
+      },
+      "flexibility": {
+        "title": "Total flexibility, no commitments",
+        "description": "Cancel or reactivate anytime.",
+        "imageAlt": "Flexibility illustration"
+      },
+      "multiDevice": {
+        "title": "Internet on all your devices, hassle-free",
+        "description": "Share your data.",
+        "imageAlt": "Multi-device internet illustration"
+      }
+    }
+  },
+  "PlansFeaturesSection": {
+    "alwaysOn": {
+      "title": "Always On",
+      "description": "If you cancel, you keep 1 GB free per month for life. You'll always have a connection for the essentials.",
+      "iconAlt": "Always On feature icon"
+    },
+    "globalCoverage": {
+      "title": "Global coverage",
+      "description": "One eSIM for multiple destinations. Connect automatically when crossing borders without changing anything.",
+      "iconAlt": "Global coverage feature icon"
+    },
+    "unlimitedData": {
+      "title": "Unlimited data",
+      "description": "Browse without limits at high speed. Forget about monitoring your usage or topping up your credits.",
+      "iconAlt": "Unlimited data feature icon"
+    },
+    "shareInternet": {
+      "title": "Share internet",
+      "description": "Share your mobile data with your computer, tablet, or other devices.",
+      "iconAlt": "Share internet feature icon"
+    },
+    "cancelAnytime": {
+      "title": "Cancel anytime",
+      "description": "No commitment. Easily manage or cancel your subscription from your user profile.",
+      "iconAlt": "Cancel anytime feature icon"
+    },
+    "support": {
+      "title": "Support 24/7",
+      "description": "We are available at any time, every day. Human customer service via chat and email.",
+      "iconAlt": "24/7 support feature icon"
+    }
+  },
+  "ReviewsHero": {
+    "title": "What our customers say",
+    "metaTitle": "Reviews | MojoSim",
+    "metaDescription": "Read customer reviews of MojoSim eSIM plans and see why travelers trust our global connectivity.",
+    "subtitle": "Discover the experience of other travelers through their eSIM reviews",
+    "imageAlt": "Customer reviews illustration"
+  },
+  "ContactHero": {
+    "title": "Need assistance?",
+    "metaTitle": "Contact Us | MojoSim",
+    "metaDescription": "Contact MojoSim support anytime. We’re here 24/7 to help with eSIM setup, plans, and troubleshooting.",
+    "subtitle": "Our support team is always ready to help!",
+    "imageAlt": "Customer support illustration"
+  },
+  "DestinationsMeta": {
+    "metaTitle": "Destinations | MojoSim",
+    "metaDescription": "Find the best MojoSim eSIM for your destination and stay connected with fast, reliable data while you travel."
+  },
+  "DestinationHero": {
+    "heroTitle": "eSIM for {countryName}",
+    "heroImageAlt": "Travelers in {countryName}",
+    "dataModeAria": "Data plan type",
+    "tabStandard": "Standard",
+    "tabUnlimited": "Unlimited",
+    "comparisonUnlimited": "Unlimited for the same trip: {price}",
+    "comparisonUnavailable": "Unlimited is not available for this trip length.",
+    "featureUnlimited1IconAlt": "Unlimited data icon",
+    "featureUnlimited1": "Unlimited data",
+    "featureUnlimited2IconAlt": "Fast internet icon",
+    "featureUnlimited2": "Fast and reliable internet",
+    "featureUnlimited3IconAlt": "Hotspot icon",
+    "featureUnlimited3": "No more roaming charges",
+    "featureStandard1IconAlt": "Data allowance icon",
+    "featureStandard1": "Fixed data bundles you can size to your trip",
+    "featureStandard2IconAlt": "Fast internet icon",
+    "featureStandard2": "Fast and reliable internet",
+    "featureStandard3IconAlt": "Hotspot icon",
+    "featureStandard3": "Use only the data you pay for—no surprise roaming"
+  },
+  "DestinationCalculator": {
+    "cardTitleUnlimited": "Start enjoying unlimited data",
+    "cardTitleStandard": "Pick a data bundle for your trip",
+    "cardIconUnlimitedAlt": "Unlimited data",
+    "cardIconStandardAlt": "Fixed data bundle",
+    "gbTitle": "Number of GBs",
+    "gbSubtitle": "Choose how much data you need",
+    "gbEmpty": "No data options available",
+    "gbLoading": "Loading data options…",
+    "gbPlaceholder": "Select GB",
+    "daysTitle": "Number of days",
+    "daysSubtitle": "Choose your trip length",
+    "daysNoOptions": "No trip lengths available",
+    "daysPlaceholder": "Select days",
+    "daysPlaceholderEmpty": "Select GB first",
+    "ctaUnlimited": "Get Unlimited Internet",
+    "ctaStandard": "Add to cart",
+    "adding": "Adding…"
+  },
+  "ContactForm": {
+    "title": "Let's Get Started",
+    "subtitle": "We would love to hear from you and answer your questions.",
+    "fullNameLabel": "Full name",
+    "fullNamePlaceholder": "Full Name",
+    "emailLabel": "Email",
+    "emailPlaceholder": "Email",
+    "phoneLabel": "Phone number",
+    "phonePlaceholder": "Phone Number",
+    "messageLabel": "Message",
+    "messagePlaceholder": "Message",
+    "submit": "Submit",
+    "submitting": "Sending…",
+    "success": "Thank you! Your message has been sent.",
+    "dialogSuccessTitle": "Message sent",
+    "dialogErrorTitle": "Something went wrong",
+    "dialogClose": "OK",
+    "errors": {
+      "noEdgeWhitespace": "Remove spaces at the beginning or end",
+      "fullNameMin": "Full name must be at least 2 characters",
+      "fullNameMax": "Full name must be at most 100 characters",
+      "fullNameInvalid": "Use only letters, spaces, and common name characters",
+      "emailMin": "Email must be at least 5 characters",
+      "emailInvalid": "Enter a valid email address",
+      "emailMax": "Email must be at most 254 characters",
+      "phoneMin": "Phone number must be at least 7 characters",
+      "phoneMax": "Phone number must be at most 15 characters",
+      "phoneInvalid": "Use only digits and common phone symbols (+, spaces, parentheses)",
+      "phoneDigitsMin": "Enter at least 7 digits",
+      "messageMin": "Message must be at least 10 characters",
+      "messageMax": "Message must be at most 2000 characters",
+      "submitFailedDialog": "Sorry, we couldn't send your message right now. Please try again later or contact us directly via email."
+    }
+  },
+  "ContactMethods": {
+    "title": "Contact us anytime",
+    "subtitle": "We want to help! Select the contact method that works for you. Our team is here 24/7.",
+    "chatTitle": "Message us via chat",
+    "emailTitle": "Message us via email",
+    "emailSecondary": "Please, send your inquiry to <email>support@mojosim.com</email>",
+    "whatsappTitle": "Message us via WhatsApp",
+    "faqCta": "Other doubts? Go to our FAQ's",
+    "messageIconAlt": "Chat icon",
+    "mailIconAlt": "Email icon",
+    "whatsappIconAlt": "WhatsApp icon"
+  },
+  "ReviewsBenefits": {
+    "title": "We want you to have the best experience, with each purchase you will get:",
+    "dataPlans": {
+      "title": "Unlimited and Limited Data plans",
+      "description": "Choose the plan that best suits you and stay connected to your favorite apps.",
+      "iconAlt": "Unlimited data icon"
+    },
+    "fastInternet": {
+      "title": "Fast and Reliable Internet",
+      "description": "Connect to the best network at your destination with speed up to 5G.",
+      "iconAlt": "Fast internet icon"
+    },
+    "noRoaming": {
+      "title": "No more Roaming Charges",
+      "description": "No surprise charges. Pay only for the data you need for as long as you want.",
+      "iconAlt": "No roaming charges icon"
+    },
+    "support": {
+      "title": "24/7 Customer Support",
+      "description": "Our 24/7 chat support is always ready to assist you with all your questions.",
+      "iconAlt": "Customer support icon"
+    }
+  },
+  "RecentReviews": {
+    "title": "Read the most recent clients reviews:",
+    "excellent": "Excellent",
+    "basedOn": "Based on <highlight>78,349+ reviews </highlight> on",
+    "trustpilot": "TrustPilot",
+    "cards": {
+      "james": {
+        "name": "James Miller",
+        "dateLabel": "Reviewed on: <highlight>March 12th 2026</highlight>",
+        "body": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled."
+      },
+      "sophia": {
+        "name": "Sophia Garcia",
+        "dateLabel": "Reviewed on: <highlight>March 10th 2026</highlight>",
+        "body": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled."
+      },
+      "olivia": {
+        "name": "Olivia Smith",
+        "dateLabel": "Reviewed on: <highlight>March 8th 2026</highlight>",
+        "body": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled."
+      },
+      "michael": {
+        "name": "Michael Davis",
+        "dateLabel": "Reviewed on: <highlight>March 6th 2026</highlight>",
+        "body": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled."
+      }
+    }
+  },
+  "WebsiteReviews": {
+    "title": "Our Website Reviews",
+    "subtitle": "Customer experiences with our packages and destination services",
+    "tabs": {
+      "packages": "Packages",
+      "locations": "Locations"
+    },
+    "packages": {
+      "cards": {
+        "james": {
+          "name": "James Miller",
+          "dateLabel": "March 12th 2026",
+          "body": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled.",
+          "avatarAlt": "Reviewer avatar"
+        },
+        "sophia": {
+          "name": "Sophia Garcia",
+          "dateLabel": "March 12th 2026",
+          "body": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled.",
+          "avatarAlt": "Reviewer avatar"
+        },
+        "olivia": {
+          "name": "James Miller",
+          "dateLabel": "March 12th 2026",
+          "body": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled.",
+          "avatarAlt": "Reviewer avatar"
+        }
+      }
+    },
+    "locations": {
+      "cards": {
+        "james": {
+          "name": "James Miller",
+          "dateLabel": "March 12th 2026",
+          "body": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled.",
+          "avatarAlt": "Reviewer avatar"
+        },
+        "sophia": {
+          "name": "Sophia Garcia",
+          "dateLabel": "March 12th 2026",
+          "body": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled.",
+          "avatarAlt": "Reviewer avatar"
+        },
+        "olivia": {
+          "name": "James Miller",
+          "dateLabel": "March 12th 2026",
+          "body": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled.",
+          "avatarAlt": "Reviewer avatar"
+        }
+      }
+    }
+  },
+  "ReviewsFAQ": {
+    "title": "Still have doubts? That’s okay!",
+    "subtitle": "Find more information in our Frequently Asked Questions",
+    "cta": "Go to FAQs"
+  },
+  "DestinationFAQTabs": {
+    "destinationFaq": "Destination FAQ",
+    "aboutEsim": "About eSIM",
+    "howEsimWorks": "How eSIM Work",
+    "mojosimService": "MojoSim Service"
+  },
+  "DestinationConnection": {
+    "title": "Fast and reliable connection",
+    "left": {
+      "point1": "Clear video calls with no delays.",
+      "point2": "Share stories in just a few seconds.",
+      "point3": "Enjoy creating video content and super fast uploading.",
+      "point4": "Find your way wherever you go!"
+    },
+    "right": {
+      "title": "The best Performance in all your apps",
+      "description": "Discover the freedom of reliable connectivity with high speed 4G and 5G. MojoSim keeps you connected, no matter the adventure!"
+    }
+  },
+  "DestinationAdvantages": {
+    "title": "Advantages of using MojoSim eSIM in {countryName}",
+    "subtitle": "Change of plans? No problem at all!",
+    "description": "Purchase your Holafly eSIM with added peace of mind. You have up to 6 months to request a refund.",
+    "learnMore": "Learn more",
+    "social": {
+      "whatsappAlt": "WhatsApp",
+      "instagramAlt": "Instagram",
+      "telegramAlt": "Telegram"
+    },
+    "items": {
+      "whatsapp": {
+        "title": "Keep your WhatsApp number",
+        "description": "You can call and message all your contacts on WhatsApp, like you're in the same country. Don't lose touch with family and friends.",
+        "iconAlt": "WhatsApp feature icon"
+      },
+      "bestEsim": {
+        "title": "The Best Travel eSIM for {countryName}",
+        "description": "Buy an <highlight>International eSIM for {countryName}</highlight> and enjoy <highlight>Unlimited Data at 5G/4G </highlight> speeds across the country. Avoid roaming fees and stay connected at all times <highlight>high-speed internet</highlight> in minutes abroad whether you are travelling or working.",
+        "iconAlt": "Travel eSIM feature icon"
+      },
+      "unlimited": {
+        "title": "Unlimited data plans",
+        "description": "No more top-ups or worrying about running out of data. With prepaid unlimited data in {countryName}, you can relax knowing we've got you covered.",
+        "iconAlt": "Unlimited data feature icon"
+      },
+      "support247": {
+        "title": "24/7 customer support",
+        "description": "The eSIM is easy to use, but if you have questions or experience technical issues you can reach us by email or our 24 hour chat support. We're here to help.",
+        "iconAlt": "24/7 support feature icon"
+      },
+      "immediate": {
+        "title": "Immediate delivery",
+        "description": "If you're in a rush or you're already traveling, don't worry about waiting for delivery. We send the {countryName} eSIM immediately to your email, so you can connect in seconds.",
+        "iconAlt": "Immediate delivery feature icon"
+      },
+      "sharedData": {
+        "title": "Share your data with family and friends",
+        "description": "Share 1 GB of data per day with family, friends, or fellow travelers. Use your smartphone to create a WiFi network and connect multiple devices. Your total sharable data depends on the length of your plan (for example, a 7-day plan includes 7 GB).",
+        "iconAlt": "Shared data feature icon"
+      }
+    }
+  },
+  "DestinationEsimPrices": {
+    "titleLeading": "eSIM prices for",
+    "subtitle": "MojoSim, the best eSIM for {countryName}",
+    "daysHeader": "Number of days",
+    "daysHeaderStandard": "Plan",
+    "priceHeader": "Price",
+    "dayRow": "{days} days",
+    "dayRowStandard": "{days} days · {dataLabel}",
+    "daysIconAlt": "Calendar icon",
+    "priceIconAlt": "Payment icon"
+  },
+  "DestinationSupportBanner": {
+    "title": "Don't worry! We are here for you.",
+    "subtitle": "If you have any questions during this process, remember we're here to assist you, 24/7 through our Chat Support.",
+    "cta": "Let's Talk",
+    "logoAlt": "MojoSim logo mark",
+    "imageAlt": "Customer support illustration"
+  },
+  "TravelClubPage": {
+    "title": "Travel Club",
+    "message": "Welcome to the MojoSim Travel Club."
+  },
+  "AffiliatesPage": {
+    "title": "Affiliates Program",
+    "message": "Earn with MojoSim Affiliates."
+  },
+  "BusinessPage": {
+    "title": "MojoSim for Business",
+    "message": "Tailored solutions for your enterprise."
+  },
+  "BlogPage": {
+    "title": "MojoSim Blog",
+    "message": "Latest news and travel tips."
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for does not exist or has been moved.",
+    "goHome": "Go to home",
+    "contactSupport": "Contact support"
+  },
+  "FAQTabsPage": {
+    "title": "Frequently Asked Questions (FAQs)",
+    "subtitle": "Switch tabs to find answers by section",
+    "tabs": {
+      "home": "Home",
+      "about": "About",
+      "review": "Review",
+      "plan": "Plan",
+      "destinations": "Destinations"
+    },
+    "home": {
+      "items": [
+        {
+          "question": "What is an eSIM?",
+          "answer": "An eSIM is a digital SIM profile that lets you connect without inserting a physical card."
+        },
+        {
+          "question": "How fast is MojoSim internet?",
+          "answer": "You can get 4G/LTE and in supported areas even 5G, depending on local network availability."
+        },
+        {
+          "question": "Can I keep my WhatsApp number?",
+          "answer": "Yes. WhatsApp stays linked to your number, so you can continue using it normally."
+        },
+        {
+          "question": "Do I need data roaming enabled?",
+          "answer": "Yes, enable data roaming on your eSIM line when you arrive so it can connect."
+        }
+      ]
+    },
+    "about": {
+      "items": [
+        {
+          "question": "What does MojoSim do?",
+          "answer": "MojoSim provides global eSIM connectivity for travelers with simple activation and reliable support."
+        },
+        {
+          "question": "In how many destinations is coverage available?",
+          "answer": "Coverage is available in 160+ destinations, with plans depending on country or region."
+        },
+        {
+          "question": "Is customer support available 24/7?",
+          "answer": "Yes. Support is available 24/7 through chat and email channels."
+        },
+        {
+          "question": "Can I contact support before buying?",
+          "answer": "Absolutely. You can contact support to check compatibility or plan details before purchase."
+        }
+      ]
+    },
+    "review": {
+      "items": [
+        {
+          "question": "Where can I read customer reviews?",
+          "answer": "You can find customer feedback on the Reviews page and trust signals integrated across the site."
+        },
+        {
+          "question": "Are reviews from real users?",
+          "answer": "Yes, reviews represent real customer experiences with activation, speed, and support."
+        },
+        {
+          "question": "Why are reviews important?",
+          "answer": "They help new customers understand reliability, coverage quality, and onboarding clarity."
+        },
+        {
+          "question": "Can I submit my own review?",
+          "answer": "Yes, after using your plan you can share your experience through the available review channels."
+        }
+      ]
+    },
+    "plan": {
+      "items": [
+        {
+          "question": "How do I choose a plan?",
+          "answer": "Pick your destination first, then select the number of days and data option that fits your trip."
+        },
+        {
+          "question": "Can I top up my plan?",
+          "answer": "If your plan supports top-up, you can add more data through your account."
+        },
+        {
+          "question": "Can I cancel monthly plans?",
+          "answer": "Yes, monthly plans can be managed or canceled according to the plan terms."
+        },
+        {
+          "question": "Are there hidden fees?",
+          "answer": "No hidden fees. Pricing is shown clearly before checkout."
+        }
+      ]
+    },
+    "destinations": {
+      "items": [
+        {
+          "question": "How do I check destination coverage?",
+          "answer": "Open the destination list and choose your country to see available plan options."
+        },
+        {
+          "question": "Can I use one eSIM across countries?",
+          "answer": "Regional or global plans can work across multiple countries without changing profiles."
+        },
+        {
+          "question": "What if I travel to multiple destinations?",
+          "answer": "Choose a regional/global plan or separate country plans depending on your route."
+        },
+        {
+          "question": "Will speed vary by destination?",
+          "answer": "Yes, speeds can vary based on local partner network conditions and coverage quality."
+        }
+      ]
+    }
+  }
+}

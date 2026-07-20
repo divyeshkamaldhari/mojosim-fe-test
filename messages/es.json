@@ -1,0 +1,546 @@
+{
+  "HomePage": {
+    "title": "Bienvenido a MojoSim",
+    "metaTitle": "MojoSim | Planes eSIM internacionales",
+    "metaDescription": "Mantente conectado en todo el mundo con los planes de datos eSIM de MojoSim. Activación rápida, cobertura confiable y soporte 24/7.",
+    "description": "Comience editando <path>src/app/page.tsx</path>",
+    "saveAndSee": "Guarde y vea sus cambios al instante.",
+    "deployNow": "Desplegar ahora",
+    "readDocs": "Lea nuestra documentación",
+    "learn": "Aprender",
+    "examples": "Ejemplos",
+    "goToNextjs": "Ir a nextjs.org →"
+  },
+  "Hero": {
+    "badge": "Tarjeta eSIM internacional",
+    "title1": "Mantente ",
+    "title2": "Conectado",
+    "title3": " dondequiera que te lleve tu viaje.",
+    "description": "Con la eSIM de MojoSim, disfruta de acceso a internet sin interrupciones en cada viaje y evita costosos cargos por roaming cuando regreses a casa.",
+    "idealPlan": "Encuentra tu plan ideal",
+    "travelPlaceholder": "¿A dónde vas a viajar?",
+    "daysPlaceholder": "¿Por cuántos días?",
+    "searchButton": "Buscar Plan",
+    "trustpilotPrefix": "Basado en más de 78,349",
+    "trustpilotSuffix": "reseñas de clientes en"
+  },
+  "Trustpilot": {
+    "basedOnPrefix": "Basado en",
+    "reviewCount": "{count} reseñas",
+    "basedOnSuffix": "en"
+  },
+  "Steps": {
+    "title": "Disfruta de datos ilimitados en 3 pasos",
+    "step1": "<highlight>Elige tu destino</highlight> y <highlight>selecciona los días</highlight> para el plan de datos que necesitas. <link>Comprueba la compatibilidad aquí</link>",
+    "step2": "Instala tu eSIM <highlight>usando la guía de configuración en tu correo.</highlight>",
+    "step3": "<highlight>Activa tu eSIM al llegar</highlight> y conéctate al instante."
+  },
+  "PlansSteps": {
+    "title": "Disfruta de datos ilimitados en 3 pasos",
+    "step1": "<highlight>Personaliza tu plan</highlight> seleccionando los días de <highlight>internet ilimitado</highlight> que necesitas. <link>Comprueba la compatibilidad aquí</link>",
+    "step1Link": "Consulta la lista de compatibilidad",
+    "step2": "<highlight>Instala tu eSIM</highlight> con el método que prefieras. Usa la guía en la <highlight>app o por correo</highlight>.",
+    "step3": "<highlight>Activa tu eSIM al llegar</highlight> y conéctate al instante."
+  },
+  "Navbar": {
+    "home": "Inicio",
+    "destinations": "Destinos",
+    "about": "Nosotros",
+    "contact": "Contacto"
+  },
+  "LegalTerms": {
+    "title": "Términos y condiciones",
+    "metaTitle": "Términos y condiciones | MojoSim",
+    "metaDescription": "Términos y condiciones de los servicios eSIM de MojoSim, programa de fidelidad Travel Club y políticas relacionadas."
+  },
+  "Footer": {
+    "rights": "© 2026 MojoSim. Todos los derechos reservados."
+  },
+  "AboutPage": {
+    "title": "¡Hola! Somos MojoSim",
+    "metaTitle": "Nosotros | MojoSim",
+    "metaDescription": "Conoce al equipo de MojoSim y descubre cómo conectamos a viajeros de todo el mundo con un servicio eSIM confiable.",
+    "description": "Descubre <brand>MojoSim</brand>, el equipo y todas las vacantes abiertas",
+    "joinUs": "Únete",
+    "carouselLabel": "Equipo destacado",
+    "timelineTitle": "Conectando el mundo un viaje a la vez",
+    "timelineDescription": "Durante un viaje a Tailandia, Pedro y Lidia, fundadores de MojoSim, sufrieron la frustración de no tener conexión en el extranjero. De ahí surgió la idea de permitir comprar planes de datos para cualquier destino.",
+    "timelineMarqueeLabel": "Línea de tiempo de la empresa"
+  },
+  "PlansPage": {
+    "title": "Planes de MojoSim",
+    "message": "Esta es la página de planes."
+  },
+  "PlansHero": {
+    "kicker": "Descubre nuestros planes mensuales de datos eSIM",
+    "metaTitle": "Planes | MojoSim",
+    "metaDescription": "Explora los planes eSIM de MojoSim con cobertura global, suscripciones flexibles y activación rápida, pensados para viajeros frecuentes.",
+    "title": "Un plan de datos <highlight>global</highlight> para viajeros frecuentes.",
+    "subtitle": "Planes mensuales de datos globales para mantenerte conectado en cualquier lugar y en cualquier momento.",
+    "subtitleLead": "Planes mensuales de datos globales para mantenerte conectado en cualquier lugar y en cualquier momento.",
+    "subtitlePricing": "Desde {price}/mes. Cancela cuando quieras.",
+    "cta": "Conéctate ahora",
+    "benefits": {
+      "globalCoverage": {
+        "title": "Cobertura global",
+        "description": "Siempre conectado en más de 160 destinos.",
+        "imageAlt": "Ilustración de cobertura global"
+      },
+      "flexibility": {
+        "title": "Flexibilidad total, sin compromisos",
+        "description": "Cancela o reactiva cuando quieras.",
+        "imageAlt": "Ilustración de flexibilidad"
+      },
+      "multiDevice": {
+        "title": "Internet en todos tus dispositivos, sin complicaciones",
+        "description": "Comparte tus datos.",
+        "imageAlt": "Ilustración de internet en varios dispositivos"
+      }
+    }
+  },
+  "PlansFeaturesSection": {
+    "alwaysOn": {
+      "title": "Siempre activo",
+      "description": "Si cancelas, conservas 1 GB gratis al mes para siempre. Siempre tendrás conexión para lo esencial.",
+      "iconAlt": "Icono de la función siempre activo"
+    },
+    "globalCoverage": {
+      "title": "Cobertura global",
+      "description": "Una eSIM para múltiples destinos. Conéctate automáticamente al cruzar fronteras sin cambiar nada.",
+      "iconAlt": "Icono de la función cobertura global"
+    },
+    "unlimitedData": {
+      "title": "Datos ilimitados",
+      "description": "Navega sin límites a alta velocidad. Olvídate de controlar tu consumo o recargar saldo.",
+      "iconAlt": "Icono de la función datos ilimitados"
+    },
+    "shareInternet": {
+      "title": "Comparte internet",
+      "description": "Comparte tus datos móviles con tu ordenador, tablet u otros dispositivos.",
+      "iconAlt": "Icono de la función compartir internet"
+    },
+    "cancelAnytime": {
+      "title": "Cancela cuando quieras",
+      "description": "Sin compromiso. Gestiona o cancela tu suscripción fácilmente desde tu perfil de usuario.",
+      "iconAlt": "Icono de la función cancelar cuando quieras"
+    },
+    "support": {
+      "title": "Soporte 24/7",
+      "description": "Estamos disponibles en cualquier momento, todos los días. Atención humana por chat y correo electrónico.",
+      "iconAlt": "Icono de la función soporte 24/7"
+    }
+  },
+  "ReviewsHero": {
+    "title": "Lo que dicen nuestros clientes",
+    "metaTitle": "Reseñas | MojoSim",
+    "metaDescription": "Lee reseñas de clientes sobre los planes eSIM de MojoSim y descubre por qué los viajeros confían en nuestra conectividad global.",
+    "subtitle": "Descubre la experiencia de otros viajeros a través de sus reseñas de eSIM",
+    "imageAlt": "Ilustración de reseñas de clientes"
+  },
+  "ContactHero": {
+    "title": "¿Necesitas ayuda?",
+    "metaTitle": "Contacto | MojoSim",
+    "metaDescription": "Contacta con el soporte de MojoSim cuando quieras. Estamos disponibles 24/7 para ayudarte con la instalación y el uso de tu eSIM.",
+    "subtitle": "¡Nuestro equipo de soporte siempre está listo para ayudarte!",
+    "imageAlt": "Ilustración de atención al cliente"
+  },
+  "DestinationsMeta": {
+    "metaTitle": "Destinos | MojoSim",
+    "metaDescription": "Encuentra la mejor eSIM de MojoSim para tu destino y mantente conectado con datos rápidos y confiables durante tu viaje."
+  },
+  "DestinationHero": {
+    "heroTitle": "eSIM para {countryName}",
+    "heroImageAlt": "Viajeros en {countryName}",
+    "dataModeAria": "Tipo de plan de datos",
+    "tabStandard": "Estándar",
+    "tabUnlimited": "Ilimitado",
+    "comparisonUnlimited": "Ilimitado para el mismo viaje: {price}",
+    "comparisonUnavailable": "No hay opción ilimitada para esta duración del viaje.",
+    "featureUnlimited1IconAlt": "Icono de datos ilimitados",
+    "featureUnlimited1": "Datos ilimitados",
+    "featureUnlimited2IconAlt": "Icono de internet rápido",
+    "featureUnlimited2": "Internet rápido y confiable",
+    "featureUnlimited3IconAlt": "Icono de hotspot",
+    "featureUnlimited3": "Sin cargos de roaming",
+    "featureStandard1IconAlt": "Icono de datos fijos",
+    "featureStandard1": "Paquetes de datos fijos que puedes ajustar a tu viaje",
+    "featureStandard2IconAlt": "Icono de internet rápido",
+    "featureStandard2": "Internet rápido y confiable",
+    "featureStandard3IconAlt": "Icono de hotspot",
+    "featureStandard3": "Usa solo los datos que pagas, sin roaming sorpresa"
+  },
+  "DestinationCalculator": {
+    "cardTitleUnlimited": "Empieza a disfrutar datos ilimitados",
+    "cardTitleStandard": "Elige un paquete de datos para tu viaje",
+    "cardIconUnlimitedAlt": "Datos ilimitados",
+    "cardIconStandardAlt": "Paquete de datos fijo",
+    "gbTitle": "Cantidad de GB",
+    "gbSubtitle": "Elige cuántos datos necesitas",
+    "gbEmpty": "No hay opciones de datos disponibles",
+    "gbLoading": "Cargando opciones de datos…",
+    "gbPlaceholder": "Selecciona GB",
+    "daysTitle": "Cantidad de días",
+    "daysSubtitle": "Elige la duración del viaje",
+    "daysNoOptions": "No hay duraciones disponibles",
+    "daysPlaceholder": "Selecciona días",
+    "daysPlaceholderEmpty": "Selecciona GB primero",
+    "ctaUnlimited": "Obtener internet ilimitado",
+    "ctaStandard": "Añadir al carrito",
+    "adding": "Añadiendo…"
+  },
+  "ContactForm": {
+    "title": "Empecemos",
+    "subtitle": "Nos encantaría saber de ti y responder tus preguntas.",
+    "fullNameLabel": "Nombre completo",
+    "fullNamePlaceholder": "Nombre completo",
+    "emailLabel": "Correo electrónico",
+    "emailPlaceholder": "Correo electrónico",
+    "phoneLabel": "Número de teléfono",
+    "phonePlaceholder": "Número de teléfono",
+    "messageLabel": "Mensaje",
+    "messagePlaceholder": "Mensaje",
+    "submit": "Enviar",
+    "submitting": "Enviando…",
+    "success": "¡Gracias! Tu mensaje ha sido enviado.",
+    "dialogSuccessTitle": "Mensaje enviado",
+    "dialogErrorTitle": "Algo salió mal",
+    "dialogClose": "Entendido",
+    "errors": {
+      "noEdgeWhitespace": "Quita los espacios al inicio o al final",
+      "fullNameMin": "El nombre debe tener al menos 2 caracteres",
+      "fullNameMax": "El nombre no puede superar los 100 caracteres",
+      "fullNameInvalid": "Usa solo letras, espacios y caracteres habituales en nombres",
+      "emailMin": "El correo debe tener al menos 5 caracteres",
+      "emailInvalid": "Introduce un correo electrónico válido",
+      "emailMax": "El correo no puede superar los 254 caracteres",
+      "phoneMin": "El teléfono debe tener al menos 7 caracteres",
+      "phoneMax": "El teléfono no puede superar los 15 caracteres",
+      "phoneInvalid": "Usa solo dígitos y símbolos habituales (+, espacios, paréntesis)",
+      "phoneDigitsMin": "Introduce al menos 7 dígitos",
+      "messageMin": "El mensaje debe tener al menos 10 caracteres",
+      "messageMax": "El mensaje no puede superar los 2000 caracteres",
+      "submitFailedDialog": "Lo sentimos, no pudimos enviar tu mensaje en este momento. Inténtalo más tarde o contáctanos directamente por correo electrónico."
+    }
+  },
+  "ContactMethods": {
+    "title": "Contáctanos cuando quieras",
+    "subtitle": "¡Queremos ayudarte! Elige el método que prefieras. Nuestro equipo está disponible 24/7.",
+    "chatTitle": "Escríbenos por el chat",
+    "emailTitle": "Escríbenos por correo",
+    "emailSecondary": "Envía tu consulta a <email>support@mojosim.com</email>",
+    "whatsappTitle": "Escríbenos por WhatsApp",
+    "faqCta": "¿Más dudas? Ve a nuestras FAQ",
+    "messageIconAlt": "Icono de chat",
+    "mailIconAlt": "Icono de correo",
+    "whatsappIconAlt": "Icono de WhatsApp"
+  },
+  "ReviewsBenefits": {
+    "title": "Queremos que tengas la mejor experiencia, con cada compra obtendrás:",
+    "dataPlans": {
+      "title": "Planes de datos ilimitados y limitados",
+      "description": "Elige el plan que mejor se adapte a ti y mantente conectado a tus apps favoritas.",
+      "iconAlt": "Icono de datos ilimitados"
+    },
+    "fastInternet": {
+      "title": "Internet rápido y confiable",
+      "description": "Conéctate a la mejor red en tu destino con velocidad de hasta 5G.",
+      "iconAlt": "Icono de internet rápido"
+    },
+    "noRoaming": {
+      "title": "Sin cargos de roaming",
+      "description": "Sin cargos sorpresa. Paga solo por los datos que necesitas durante el tiempo que quieras.",
+      "iconAlt": "Icono de sin roaming"
+    },
+    "support": {
+      "title": "Soporte al cliente 24/7",
+      "description": "Nuestro chat 24/7 siempre está listo para ayudarte con todas tus preguntas.",
+      "iconAlt": "Icono de soporte al cliente"
+    }
+  },
+  "RecentReviews": {
+    "title": "Lee las reseñas más recientes de nuestros clientes:",
+    "excellent": "Excelente",
+    "basedOn": "Basado en más de <highlight>78.349</highlight> reseñas en",
+    "trustpilot": "TrustPilot",
+    "cards": {
+      "james": {
+        "name": "James Miller",
+        "dateLabel": "Reseñado el: 12 de marzo de 2026",
+        "body": "Lorem Ipsum es simplemente texto de relleno de la industria de la impresión y la composición tipográfica. Lorem Ipsum ha sido el texto estándar desde el siglo XVI, cuando un impresor desconocido tomó una galera de tipos y los mezcló."
+      },
+      "sophia": {
+        "name": "Sophia Garcia",
+        "dateLabel": "Reseñado el: 10 de marzo de 2026",
+        "body": "Lorem Ipsum es simplemente texto de relleno de la industria de la impresión y la composición tipográfica. Lorem Ipsum ha sido el texto estándar desde el siglo XVI, cuando un impresor desconocido tomó una galera de tipos y los mezcló."
+      },
+      "olivia": {
+        "name": "Olivia Smith",
+        "dateLabel": "Reseñado el: 8 de marzo de 2026",
+        "body": "Lorem Ipsum es simplemente texto de relleno de la industria de la impresión y la composición tipográfica. Lorem Ipsum ha sido el texto estándar desde el siglo XVI, cuando un impresor desconocido tomó una galera de tipos y los mezcló."
+      },
+      "michael": {
+        "name": "Michael Davis",
+        "dateLabel": "Reseñado el: 6 de marzo de 2026",
+        "body": "Lorem Ipsum es simplemente texto de relleno de la industria de la impresión y la composición tipográfica. Lorem Ipsum ha sido el texto estándar desde el siglo XVI, cuando un impresor desconocido tomó una galera de tipos y los mezcló."
+      }
+    }
+  },
+  "WebsiteReviews": {
+    "title": "Reseñas de nuestro sitio web",
+    "subtitle": "Experiencias de clientes con nuestros paquetes y servicios de destinos",
+    "tabs": {
+      "packages": "Paquetes",
+      "locations": "Ubicaciones"
+    },
+    "packages": {
+      "cards": {
+        "james": {
+          "name": "James Miller",
+          "dateLabel": "12 de marzo de 2026",
+          "body": "Lorem Ipsum es simplemente texto de relleno de la industria de la impresión y la composición tipográfica. Lorem Ipsum ha sido el texto estándar desde el siglo XVI, cuando un impresor desconocido tomó una galera de tipos y los mezcló.",
+          "avatarAlt": "Avatar del revisor"
+        },
+        "sophia": {
+          "name": "Sophia Garcia",
+          "dateLabel": "12 de marzo de 2026",
+          "body": "Lorem Ipsum es simplemente texto de relleno de la industria de la impresión y la composición tipográfica. Lorem Ipsum ha sido el texto estándar desde el siglo XVI, cuando un impresor desconocido tomó una galera de tipos y los mezcló.",
+          "avatarAlt": "Avatar del revisor"
+        },
+        "olivia": {
+          "name": "James Miller",
+          "dateLabel": "12 de marzo de 2026",
+          "body": "Lorem Ipsum es simplemente texto de relleno de la industria de la impresión y la composición tipográfica. Lorem Ipsum ha sido el texto estándar desde el siglo XVI, cuando un impresor desconocido tomó una galera de tipos y los mezcló.",
+          "avatarAlt": "Avatar del revisor"
+        }
+      }
+    },
+    "locations": {
+      "cards": {
+        "james": {
+          "name": "James Miller",
+          "dateLabel": "12 de marzo de 2026",
+          "body": "Lorem Ipsum es simplemente texto de relleno de la industria de la impresión y la composición tipográfica. Lorem Ipsum ha sido el texto estándar desde el siglo XVI, cuando un impresor desconocido tomó una galera de tipos y los mezcló.",
+          "avatarAlt": "Avatar del revisor"
+        },
+        "sophia": {
+          "name": "Sophia Garcia",
+          "dateLabel": "12 de marzo de 2026",
+          "body": "Lorem Ipsum es simplemente texto de relleno de la industria de la impresión y la composición tipográfica. Lorem Ipsum ha sido el texto estándar desde el siglo XVI, cuando un impresor desconocido tomó una galera de tipos y los mezcló.",
+          "avatarAlt": "Avatar del revisor"
+        },
+        "olivia": {
+          "name": "James Miller",
+          "dateLabel": "12 de marzo de 2026",
+          "body": "Lorem Ipsum es simplemente texto de relleno de la industria de la impresión y la composición tipográfica. Lorem Ipsum ha sido el texto estándar desde el siglo XVI, cuando un impresor desconocido tomó una galera de tipos y los mezcló.",
+          "avatarAlt": "Avatar del revisor"
+        }
+      }
+    }
+  },
+  "ReviewsFAQ": {
+    "title": "¿Aún tienes dudas? ¡No pasa nada!",
+    "subtitle": "Encuentra más información en nuestras Preguntas Frecuentes",
+    "cta": "Ir a FAQs"
+  },
+  "FAQPage": {
+    "metaTitle": "Preguntas frecuentes | MojoSim",
+    "metaDescription": "Encuentra respuestas a preguntas comunes sobre la instalación, activación, compatibilidad, planes y soporte de eSIM de MojoSim."
+  },
+  "DestinationFAQTabs": {
+    "destinationFaq": "Preguntas de destino",
+    "aboutEsim": "Acerca de eSIM",
+    "howEsimWorks": "CÃ³mo funciona eSIM",
+    "mojosimService": "Servicio MojoSim"
+  },
+  "DestinationConnection": {
+    "title": "Conexión rápida y confiable",
+    "left": {
+      "point1": "Videollamadas claras sin demoras.",
+      "point2": "Comparte historias en solo unos segundos.",
+      "point3": "Disfruta crear contenido en video y subirlo súper rápido.",
+      "point4": "Encuentra tu camino dondequiera que vayas."
+    },
+    "right": {
+      "title": "El mejor rendimiento en todas tus apps",
+      "description": "Descubre la libertad de una conectividad confiable con alta velocidad 4G and 5G. ¡MojoSim te mantiene conectado sin importar la aventura!"
+    }
+  },
+  "DestinationAdvantages": {
+    "title": "Ventajas de usar MojoSim eSIM en {countryName}",
+    "subtitle": "¿Cambio de planes? ¡No hay problema!",
+    "description": "Purchase your Holafly eSIM with added peace of mind. You have up to 6 months to request a refund.",
+    "learnMore": "Saber más",
+    "social": {
+      "whatsappAlt": "WhatsApp",
+      "instagramAlt": "Instagram",
+      "telegramAlt": "Telegram"
+    },
+    "items": {
+      "whatsapp": {
+        "title": "Mantén tu número de WhatsApp",
+        "description": "Puedes llamar y enviar mensajes a todos tus contactos por WhatsApp, como si estuvieras en el mismo país. No pierdas el contacto con familiares y amigos.",
+        "iconAlt": "Icono de función de WhatsApp"
+      },
+      "bestEsim": {
+        "title": "La mejor eSIM de viaje para {countryName}",
+        "description": "Compra una <highlight>eSIM internacional para {countryName}</highlight> y disfruta <highlight>datos ilimitados a velocidades 5G/4G</highlight> en todo el país. Evita cargos de roaming y mantente conectado en todo momento con <highlight>internet de alta velocidad</highlight> en minutos, ya sea que viajes o trabajes.",
+        "iconAlt": "Icono de función de eSIM de viaje"
+      },
+      "unlimited": {
+        "title": "Planes de datos ilimitados",
+        "description": "Olvídate de las recargas o de preocuparte por quedarte sin datos. Con datos ilimitados prepago en {countryName}, puedes relajarte sabiendo que te cubrimos.",
+        "iconAlt": "Icono de función de datos ilimitados"
+      },
+      "support247": {
+        "title": "Soporte al cliente 24/7",
+        "description": "La eSIM es fácil de usar, pero si tienes preguntas o problemas técnicos puedes escribirnos por email o por nuestro chat 24 horas. Estamos aquí para ayudarte.",
+        "iconAlt": "Icono de función de soporte 24/7"
+      },
+      "immediate": {
+        "title": "Entrega inmediata",
+        "description": "Si tienes prisa o ya estás viajando, no te preocupes por la espera. Enviamos la eSIM para {countryName} de inmediato a tu correo, para que te conectes en segundos.",
+        "iconAlt": "Icono de función de entrega inmediata"
+      },
+      "sharedData": {
+        "title": "Comparte tus datos con familia y amigos",
+        "description": "Comparte 1 GB de datos por día con familiares, amigos o compañeros de viaje. Usa tu smartphone para crear una red WiFi y conectar varios dispositivos. Tus datos compartibles totales dependen de la duración de tu plan (por ejemplo, un plan de 7 días incluye 7 GB).",
+        "iconAlt": "Icono de función de datos compartidos"
+      }
+    }
+  },
+  "DestinationEsimPrices": {
+    "titleLeading": "Precios de eSIM para",
+    "subtitle": "MojoSim, la mejor eSIM para {countryName}",
+    "daysHeader": "Número de días",
+    "daysHeaderStandard": "Plan",
+    "priceHeader": "Price",
+    "dayRow": "{days} días",
+    "dayRowStandard": "{days} días · {dataLabel}",
+    "daysIconAlt": "Icono de calendario",
+    "priceIconAlt": "Icono de pago"
+  },
+  "DestinationSupportBanner": {
+    "title": "¡No te preocupes! Estamos aquí para ayudarte.",
+    "subtitle": "Si tienes alguna pregunta durante este proceso, recuerda que estamos aquí para asistirte 24/7 a través de nuestro chat de soporte.",
+    "cta": "Hablemos",
+    "logoAlt": "Isotipo de MojoSim",
+    "imageAlt": "Ilustración de atención al cliente"
+  },
+  "NotFound": {
+    "title": "Página no encontrada",
+    "description": "La página que buscas no existe o fue movida.",
+    "goHome": "Ir al inicio",
+    "contactSupport": "Contactar soporte"
+  },
+  "FAQTabsPage": {
+    "title": "Preguntas Frecuentes (FAQs)",
+    "subtitle": "Cambia de pestaña para ver respuestas por sección",
+    "tabs": {
+      "home": "Inicio",
+      "about": "Nosotros",
+      "review": "Reseñas",
+      "plan": "Planes",
+      "destinations": "Destinos"
+    },
+    "home": {
+      "items": [
+        {
+          "question": "¿Qué es una eSIM?",
+          "answer": "Una eSIM es un perfil SIM digital que te permite conectarte sin usar una tarjeta física."
+        },
+        {
+          "question": "¿Qué velocidad ofrece MojoSim?",
+          "answer": "Puedes obtener 4G/LTE y, en zonas compatibles, incluso 5G según la red local."
+        },
+        {
+          "question": "¿Puedo mantener mi número de WhatsApp?",
+          "answer": "Sí. WhatsApp sigue vinculado a tu número y puedes usarlo con normalidad."
+        },
+        {
+          "question": "¿Debo activar el roaming de datos?",
+          "answer": "Sí, actívalo en la línea eSIM al llegar para que pueda conectarse."
+        }
+      ]
+    },
+    "about": {
+      "items": [
+        {
+          "question": "¿Qué hace MojoSim?",
+          "answer": "MojoSim ofrece conectividad eSIM global para viajeros, con activación simple y soporte confiable."
+        },
+        {
+          "question": "¿En cuántos destinos hay cobertura?",
+          "answer": "Hay cobertura en más de 160 destinos, con planes según país o región."
+        },
+        {
+          "question": "¿El soporte está disponible 24/7?",
+          "answer": "Sí. El soporte está disponible 24/7 por chat y correo electrónico."
+        },
+        {
+          "question": "¿Puedo contactar soporte antes de comprar?",
+          "answer": "Claro. Puedes escribir para confirmar compatibilidad o detalles del plan."
+        }
+      ]
+    },
+    "review": {
+      "items": [
+        {
+          "question": "¿Dónde puedo leer reseñas de clientes?",
+          "answer": "Puedes ver opiniones en la página de Reseñas y en otros bloques del sitio."
+        },
+        {
+          "question": "¿Las reseñas son de usuarios reales?",
+          "answer": "Sí, reflejan experiencias reales sobre activación, velocidad y soporte."
+        },
+        {
+          "question": "¿Por qué son importantes las reseñas?",
+          "answer": "Ayudan a nuevos clientes a entender la confiabilidad, cobertura y facilidad de uso."
+        },
+        {
+          "question": "¿Puedo enviar mi propia reseña?",
+          "answer": "Sí, después de usar tu plan puedes compartir tu experiencia en los canales disponibles."
+        }
+      ]
+    },
+    "plan": {
+      "items": [
+        {
+          "question": "¿Cómo elijo un plan?",
+          "answer": "Primero elige destino, luego selecciona días y tipo de datos según tu viaje."
+        },
+        {
+          "question": "¿Puedo recargar mi plan?",
+          "answer": "Si tu plan permite recarga, puedes añadir más datos desde tu cuenta."
+        },
+        {
+          "question": "¿Puedo cancelar planes mensuales?",
+          "answer": "Sí, los planes mensuales se pueden gestionar o cancelar según sus condiciones."
+        },
+        {
+          "question": "¿Hay cargos ocultos?",
+          "answer": "No hay cargos ocultos. El precio se muestra claramente antes del pago."
+        }
+      ]
+    },
+    "destinations": {
+      "items": [
+        {
+          "question": "¿Cómo verifico la cobertura por destino?",
+          "answer": "Abre la lista de destinos y elige tu país para ver planes disponibles."
+        },
+        {
+          "question": "¿Puedo usar una eSIM en varios países?",
+          "answer": "Los planes regionales o globales pueden funcionar en múltiples países sin cambiar perfil."
+        },
+        {
+          "question": "¿Qué hago si viajo a varios destinos?",
+          "answer": "Elige un plan regional/global o varios planes por país según tu ruta."
+        },
+        {
+          "question": "¿La velocidad cambia según el destino?",
+          "answer": "Sí, puede variar según la red asociada local y la calidad de cobertura."
+        }
+      ]
+    }
+  }
+}

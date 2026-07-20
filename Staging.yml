@@ -1,0 +1,15 @@
+name: mojosim-frontend
+services:
+  MojoSim-Frontend:
+    container_name: MojoSim-Frontend-staging
+    image: registry.webcase.me/node-projects/mojosim/mojosim-frontend:Staging
+    labels:
+      traefik.enable: "true"
+      traefik.http.routers.MojoSim-Frontend-stag.rule: Host(`mojosim.webcase.me`)
+      traefik.http.services.MojoSim-Frontend-stag.loadbalancer.server.port: "3000"
+    networks:
+      traefik-reverse-proxy: null
+networks:
+  traefik-reverse-proxy:
+    name: traefik-reverse-proxy
+    external: true

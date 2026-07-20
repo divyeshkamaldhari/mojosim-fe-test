@@ -1,0 +1,209 @@
+@import 'tailwindcss';
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --primary: #00b093;
+  --secondary: #ff063c;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --font-sans:
+    var(--font-outfit), var(--font-geist-sans), ui-sans-serif, system-ui;
+  --font-mono: var(--font-geist-mono);
+  --font-lota: var(--font-lota);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #ffffff;
+    --foreground: #0a0a0a;
+  }
+}
+
+.top-banner-gradient {
+  background: linear-gradient(90deg, #c9e9f7 0%, #7dccbf 100%);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-lota), sans-serif;
+}
+
+@media (max-width: 1024px) {
+  .ms-icon-img-steps img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .ms-feature-icon-img img {
+    width: 60px;
+  }
+}
+
+@layer base {
+  button {
+    @apply cursor-pointer;
+  }
+}
+
+/* About timeline: horizontal marquee (CSS; avoids deprecated HTML <marquee>) */
+@keyframes about-timeline-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.about-timeline-marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 1.5rem;
+  animation: about-timeline-marquee 50s linear infinite;
+}
+
+.about-timeline-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+.discover-card-wrapper .second-card {
+  margin-left: 70px;
+}
+
+.discover-card-wrapper .third-card .card-box {
+  margin-left: -55px;
+}
+/* TextField className sits on FormControl; outline root and input are descendants. */
+.hero-search-card-destination-input .MuiOutlinedInput-root.MuiInputBase-root,
+.hero-search-card-calendar-input .MuiOutlinedInput-root.MuiInputBase-root {
+  padding-left: 14px !important;
+}
+
+.hero-search-card-destination-input .MuiInputBase-input {
+  padding: 0 !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .about-timeline-marquee-track {
+    animation: none;
+  }
+}
+
+@media screen and (max-width: 478px) {
+  .discover-card-wrapper .second-card {
+    margin-left: 0px;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Dashboard — refined light surface
+   Scoped to .signal-shell so dashboard-only styles cannot leak into the rest
+   of the marketing app.
+   --------------------------------------------------------------------------- */
+
+.signal-shell {
+  background-color: #f6f7f8;
+  background-image: radial-gradient(
+    circle at 100% 0%,
+    rgba(255, 6, 60, 0.04) 0%,
+    transparent 45%
+  );
+  position: relative;
+  color: #0f1417;
+  font-family: var(--font-lota), var(--font-outfit), sans-serif;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+/* The pulsing "live" dot used by active status indicators. Default is ink. */
+@keyframes signal-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(15, 20, 23, 0.32);
+    opacity: 1;
+  }
+  50% {
+    box-shadow: 0 0 0 6px transparent;
+    opacity: 0.7;
+  }
+}
+
+.signal-pulse-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #0f1417;
+  animation: signal-pulse 1.6s ease-in-out infinite;
+  flex-shrink: 0;
+}
+
+/* Ticket-stub perforation — vertical row of dots between card body and stub. */
+.signal-perforation {
+  width: 1px;
+  align-self: stretch;
+  background-image: radial-gradient(
+    circle,
+    rgba(15, 20, 23, 0.18) 0,
+    rgba(15, 20, 23, 0.18) 1.4px,
+    transparent 1.6px
+  );
+  background-size: 4px 8px;
+  background-repeat: repeat-y;
+  background-position: center;
+  flex-shrink: 0;
+}
+
+/* Reveal-on-load: tiny stagger so the dashboard appears rather than pops. */
+@keyframes signal-rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.signal-rise {
+  animation: signal-rise 420ms ease-out both;
+}
+
+.signal-rise-delay-1 {
+  animation-delay: 50ms;
+}
+
+.signal-rise-delay-2 {
+  animation-delay: 100ms;
+}
+
+.signal-rise-delay-3 {
+  animation-delay: 150ms;
+}
+
+.signal-rise-delay-4 {
+  animation-delay: 200ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .signal-rise,
+  .signal-pulse-dot {
+    animation: none;
+  }
+}
+
+/* Rotated wordmark used by the eSIM ticket-stub. */
+.signal-vertical {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+}
