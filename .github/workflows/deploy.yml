@@ -39,11 +39,8 @@ jobs:
       - name: Build and Push Docker Image
         run: |
           echo "Building and pushing Docker image..."
-          docker build -t registry.digitalocean.com/${{ secrets.DIGITALOCEAN_REGISTRY_NAME }}/mojosim-frontend:production .
-          docker push registry.digitalocean.com/${{ secrets.DIGITALOCEAN_REGISTRY_NAME }}/mojosim-frontend:production
-          # Also tag as latest
-          docker tag registry.digitalocean.com/${{ secrets.DIGITALOCEAN_REGISTRY_NAME }}/mojosim-frontend:production registry.digitalocean.com/${{ secrets.DIGITALOCEAN_REGISTRY_NAME }}/mojosim-frontend:latest
-          docker push registry.digitalocean.com/${{ secrets.DIGITALOCEAN_REGISTRY_NAME }}/mojosim-frontend:latest
+          docker build -t registry.digitalocean.com/mojosim-registry/mojosim-frontend:production .
+          docker push registry.digitalocean.com/mojosim-registry/mojosim-frontend:production
 
   deploy:
     name: Deploy - Run Frontend Container on Host
@@ -69,14 +66,14 @@ jobs:
             docker system prune -a --force
             
             # Pull production image from DigitalOcean
-            docker pull registry.digitalocean.com/${{ secrets.DIGITALOCEAN_REGISTRY_NAME }}/mojosim-frontend:production
+            docker pull registry.digitalocean.com/mojosim-registry/mojosim-frontend:production
             
             # Run the container using direct Docker commands
             docker run -d -t \
               -p 3000:3000 \
               --name "mojosim-frontend" \
               --restart=always \
-              registry.digitalocean.com/${{ secrets.DIGITALOCEAN_REGISTRY_NAME }}/mojosim-frontend:production
+              registry.digitalocean.com/mojosim-registry/mojosim-frontend:production
             
             # Output running container status
             docker ps -f name=mojosim-frontend
