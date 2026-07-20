@@ -28,6 +28,7 @@ jobs:
           fi
           echo "Decrypting environment variables from base64 and saving to .env"
           echo "${{ vars.PROD_FRONTEND_ENV_FILE }}" | base64 -d > .env
+          cat .env
 
       - name: Log in to DigitalOcean Container Registry
         uses: docker/login-action@v3
